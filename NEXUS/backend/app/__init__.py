@@ -1,1 +1,0 @@
-"""NEXUS backend application package."""
